@@ -34,6 +34,8 @@ The basic version includes:
 
 The optional Pro add-on extends the field sets created with the free plugin. It is installed alongside this free base plugin.
 
+**MCP integration requires the Pro add-on (version 1.4.0 or later).** With WordPress 6.9 or later, the official MCP Adapter, and a compatible AI client, you can search and count users using selected custom fields created with the free plugin. AI can also propose profile and classification changes for administrator approval. MCP access is off by default and is available during the 7-day Pro trial.
+
 [Try the Pro add-on for 7 days or purchase](https://plugins.at-shift.net/en/pro/)
 
 Pro adds user classifications, visibility and editing permissions, public profiles, user directories, shortcodes, and CSV workflows for sites that need to publish or manage profile data beyond the WordPress admin screens.

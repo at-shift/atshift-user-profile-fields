@@ -78,6 +78,8 @@ Most admin-only workflows do not require any custom output code. When displaying
 
 The optional Pro add-on extends the field sets created with the free plugin. It is installed alongside this free base plugin and is not included in this repository.
 
+**MCP integration requires the Pro add-on (version 1.4.0 or later).** With WordPress 6.9 or later, the official MCP Adapter, and a compatible AI client, you can search and count users using selected custom fields created with the free plugin. AI can also propose profile and classification changes for administrator approval. MCP access is off by default and is available during the 7-day Pro trial.
+
 Pro adds user classifications, visibility and editing permissions, public profiles, user directories, and CSV workflows.
 
 - [Pro add-on features](https://plugins.at-shift.net/en/pro/)
