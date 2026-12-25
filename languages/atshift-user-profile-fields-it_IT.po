@@ -474,6 +474,18 @@ msgstr ""
 "pubblico? Puoi disconnetterti da ogni altra posizione e rimanere connesso "
 "qui."
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "Scorrimento infinito"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "Vista a griglia della libreria media."
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "Disattiva lo scorrimento infinito"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "Disabilita le scorciatoie da tastiera"

@@ -1759,6 +1759,7 @@ class Atshift_UPF_Admin {
 					'admin_color',
 					'syntax_highlighting',
 					'keyboard_shortcuts',
+					'infinite_scrolling',
 					'toolbar',
 					'sessions',
 					'application_passwords',

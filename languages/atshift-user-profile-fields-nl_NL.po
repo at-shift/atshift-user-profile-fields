@@ -470,6 +470,18 @@ msgstr ""
 "Ben je je telefoon kwijt of heb je je account ingelogd gelaten op een "
 "openbare computer? Je kunt overal elders uitloggen en hier ingelogd blijven."
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "Oneindig scrollen"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "Rasterweergave van de mediabibliotheek."
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "Oneindig scrollen uitschakelen"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "Sneltoetsen uitschakelen"

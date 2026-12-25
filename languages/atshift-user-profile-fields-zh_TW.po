@@ -450,6 +450,18 @@ msgstr ""
 "手機遺失或忘了在公用電腦登出帳號嗎？你可以登出其他所有工作階段，同時保持在此"
 "處登入。"
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "無限捲動"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "媒體庫格狀檢視設定。"
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "停用無限捲動"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "停用鍵盤快速鍵"

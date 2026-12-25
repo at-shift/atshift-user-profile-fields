@@ -463,6 +463,18 @@ msgstr ""
 "Did you lose your phone or leave your account logged in at a public "
 "computer? You can log out everywhere else, and stay logged in here."
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "Infinite Scrolling"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "Media Library grid view."
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "Disable infinite scrolling"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "Disable keyboard shortcuts"

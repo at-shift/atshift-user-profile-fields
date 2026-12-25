@@ -466,6 +466,18 @@ msgstr ""
 "bıraktınız? Diğer her yerden çıkış yapıp burada oturumunuzu açık "
 "tutabilirsiniz."
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "Sonsuz kaydırma"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "Ortam kitaplığının ızgara görünümü."
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "Sonsuz kaydırmayı devre dışı bırak"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "Klavye kısayollarını devre dışı bırak"

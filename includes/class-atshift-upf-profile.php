@@ -47,7 +47,7 @@ class Atshift_UPF_Profile {
 	 * @return array<string, array<string, string>>
 	 */
 	public static function get_core_field_options() {
-		return array(
+		$options = array(
 			'visual_editor'          => array(
 				'label'       => __( 'Visual editor', 'atshift-user-profile-fields' ),
 				'description' => __( 'Rich text editor preference.', 'atshift-user-profile-fields' ),
@@ -66,6 +66,11 @@ class Atshift_UPF_Profile {
 				'label'       => __( 'Keyboard shortcuts', 'atshift-user-profile-fields' ),
 				'description' => __( 'Comment moderation shortcut preference.', 'atshift-user-profile-fields' ),
 				'off_label'   => __( 'Disable keyboard shortcuts', 'atshift-user-profile-fields' ),
+			),
+			'infinite_scrolling'    => array(
+				'label'       => __( 'Infinite Scrolling', 'atshift-user-profile-fields' ),
+				'description' => __( 'Media Library grid view.', 'atshift-user-profile-fields' ),
+				'off_label'   => __( 'Disable infinite scrolling', 'atshift-user-profile-fields' ),
 			),
 			'toolbar'               => array(
 				'label'       => __( 'Toolbar', 'atshift-user-profile-fields' ),
@@ -142,6 +147,11 @@ class Atshift_UPF_Profile {
 				'description' => __( 'Hides the Other Roles and Capabilities section added by User Role Editor.', 'atshift-user-profile-fields' ),
 			),
 		);
+
+		if ( version_compare( $GLOBALS['wp_version'] ?? '0', '7.1', '<' ) ) {
+			unset( $options['infinite_scrolling'] );
+		}
+		return $options;
 	}
 
 	/**
@@ -324,6 +334,7 @@ class Atshift_UPF_Profile {
 			'syntax_highlighting'   => array( '.user-syntax-highlighting-wrap' ),
 			'admin_color'           => array( '.user-admin-color-wrap' ),
 			'keyboard_shortcuts'    => array( '.user-comment-shortcuts-wrap' ),
+			'infinite_scrolling'    => array( '.user-infinite-scrolling-wrap' ),
 			'toolbar'               => array( '.show-admin-bar' ),
 			'language'              => array( '.user-language-wrap' ),
 			'first_name'            => array( '.user-first-name-wrap' ),
@@ -3412,6 +3423,14 @@ class Atshift_UPF_Profile {
 
 		if ( in_array( 'keyboard_shortcuts', $disabled, true ) ) {
 			$user->comment_shortcuts = '';
+		}
+
+		// Core treats an omitted checkbox as enabled. Preserve the hidden preference.
+		if ( 'edit' === $screen && ! empty( $user->ID ) && isset( $user->infinite_scrolling )
+			&& in_array( 'infinite_scrolling', $this->get_hidden_core_fields( $settings, $screen ), true ) ) {
+			$off = in_array( 'infinite_scrolling', $disabled, true )
+				|| 'false' === get_user_meta( $user->ID, 'infinite_scrolling', true );
+			$user->infinite_scrolling = $off ? 'false' : 'true';
 		}
 
 		if ( in_array( 'toolbar', $disabled, true ) ) {

@@ -511,6 +511,18 @@ msgid ""
 "computer? You can log out everywhere else, and stay logged in here."
 msgstr ""
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr ""
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr ""
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr ""
+
 #: includes/class-atshift-upf-profile.php:68
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"

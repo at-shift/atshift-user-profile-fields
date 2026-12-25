@@ -472,6 +472,18 @@ msgstr ""
 "público? Puedes cerrar la sesión en el resto de sitios y mantenerla abierta "
 "aquí."
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "Desplazamiento infinito"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "Vista de cuadrícula de la biblioteca de medios."
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "Desactivar el desplazamiento infinito"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "Desactivar los atajos de teclado"

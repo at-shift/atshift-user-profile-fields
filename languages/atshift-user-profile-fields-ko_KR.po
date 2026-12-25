@@ -458,6 +458,18 @@ msgstr ""
 "휴대전화를 잃어버렸거나 공용 컴퓨터에 계정이 로그인된 상태로 남아 있나요? 다"
 "른 모든 곳에서 로그아웃하고 여기서는 로그인 상태를 유지할 수 있습니다."
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "무한 스크롤"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "미디어 라이브러리의 그리드 보기 설정입니다."
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "무한 스크롤 비활성화"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "키보드 단축키 비활성화"

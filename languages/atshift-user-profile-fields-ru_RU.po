@@ -475,6 +475,18 @@ msgstr ""
 "общедоступном компьютере? Можно выйти из всех других сеансов, оставшись в "
 "текущем."
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "Бесконечная прокрутка"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "Просмотр медиатеки в виде сетки."
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "Отключить бесконечную прокрутку"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "Отключить горячие клавиши"

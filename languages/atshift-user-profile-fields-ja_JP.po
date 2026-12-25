@@ -460,6 +460,18 @@ msgstr ""
 "は、この場所でのログインを維持したまま、他のすべての場所からログアウトできま"
 "す。"
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "無限スクロール"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "メディアライブラリのグリッドビューの設定です。"
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "無限スクロールを無効にする"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "キーボードショートカットを無効にする"

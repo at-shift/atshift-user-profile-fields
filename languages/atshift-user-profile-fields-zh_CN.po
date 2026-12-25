@@ -450,6 +450,18 @@ msgstr ""
 "手机丢失或忘记在公共计算机上注销账户了吗？您可以从其他所有位置注销，同时保持"
 "在此处登录。"
 
+#: includes/class-atshift-upf-profile.php:72
+msgid "Infinite Scrolling"
+msgstr "无限滚动"
+
+#: includes/class-atshift-upf-profile.php:73
+msgid "Media Library grid view."
+msgstr "媒体库网格视图设置。"
+
+#: includes/class-atshift-upf-profile.php:74
+msgid "Disable infinite scrolling"
+msgstr "禁用无限滚动"
+
 #: includes/class-atshift-upf-profile.php:68
 msgid "Disable keyboard shortcuts"
 msgstr "禁用键盘快捷键"

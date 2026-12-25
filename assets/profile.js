@@ -20,6 +20,7 @@
 		syntax_highlighting: ['.user-syntax-highlighting-wrap'],
 		admin_color: ['.user-admin-color-wrap'],
 		keyboard_shortcuts: ['.user-comment-shortcuts-wrap'],
+		infinite_scrolling: ['.user-infinite-scrolling-wrap'],
 		toolbar: ['.show-admin-bar'],
 		language: ['.user-language-wrap'],
 		first_name: ['.user-first-name-wrap'],
@@ -43,6 +44,7 @@
 		admin_color: ['admin_color_fresh'],
 		syntax_highlighting: ['syntax_highlighting'],
 		keyboard_shortcuts: ['comment_shortcuts'],
+		infinite_scrolling: ['infinite_scrolling'],
 		toolbar: ['admin_bar_front'],
 		language: ['locale'],
 		first_name: ['first_name'],
@@ -76,6 +78,7 @@
 			visual_editor: true,
 			syntax_highlighting: true,
 			keyboard_shortcuts: false,
+			infinite_scrolling: true,
 			toolbar: false,
 			notification: false
 		};
